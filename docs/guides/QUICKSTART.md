@@ -4,7 +4,7 @@
 
 ## 前置条件
 
-- Python 3.10+
+- Python 3.11+
 - 已完成 [安装指南](INSTALLATION.md)
 
 ## 第一步：启动后端服务

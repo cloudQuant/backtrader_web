@@ -66,15 +66,15 @@ PY
   python_minor="$(echo "$python_info" | cut -d. -f2)"
 
   if [ "$python_major" -lt 3 ] || {
-    [ "$python_major" -eq 3 ] && [ "$python_minor" -lt 10 ];
+    [ "$python_major" -eq 3 ] && [ "$python_minor" -lt 11 ];
   }; then
-    print_error "Python $python_info detected. Python 3.10+ is required."
+    print_error "Python $python_info detected. Python 3.11+ is required."
     return
   fi
 
   print_ok "Python $python_info is compatible with the backend baseline"
-  if [ "$python_major" -ne 3 ] || [ "$python_minor" -ne 10 ]; then
-    print_warn "Python 3.10.x is the CI baseline. Current version is $python_info."
+  if [ "$python_major" -ne 3 ] || [ "$python_minor" -ne 11 ]; then
+    print_warn "Python 3.11.x is the CI baseline. Current version is $python_info."
   fi
 }
 

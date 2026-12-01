@@ -5,7 +5,7 @@ This guide covers the supported local development setup for AI for Investor.
 ## Prerequisites
 
 - Operating system: Linux, macOS, or Windows with WSL2 recommended
-- Python: 3.10 or higher
+- Python: 3.11 or higher
 - Node.js: 20 LTS
 - Git
 

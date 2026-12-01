@@ -2,7 +2,7 @@
 
 AI 驱动的量化研究、策略生成、回测验证与交易辅助平台。
 
-[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
 [![Vue](https://img.shields.io/badge/Vue-3-green.svg)](https://vuejs.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-teal.svg)](https://fastapi.tiangolo.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -37,7 +37,7 @@ AI for Investor 面向量化交易者与投研团队，将自然语言研究、�
 
 ### 环境要求
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 20+
 - Git
 - Docker Compose v2（可选）

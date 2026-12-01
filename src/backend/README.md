@@ -33,8 +33,8 @@ This project uses the **fincore** library for standardized financial metric calc
 - **Average Holding Period** — Mean trade duration
 
 The `FincoreAdapter` class converts equity curves into simple returns before
-using fincore's domain metrics, with a compatible manual fallback for Python
-3.10 or unavailable dependencies. See [FINCORE_MIGRATION.md](FINCORE_MIGRATION.md)
+using fincore's domain metrics, with a compatible manual fallback for
+unavailable dependencies. See [FINCORE_MIGRATION.md](FINCORE_MIGRATION.md)
 for details.
 
 ## Quick Start

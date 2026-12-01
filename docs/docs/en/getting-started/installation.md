@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 20+
 - Git
 - Docker Compose v2 (optional, for containerized environments)

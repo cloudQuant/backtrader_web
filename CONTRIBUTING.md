@@ -111,7 +111,7 @@ additionally require a release checklist.
 
 ### Prerequisites
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 20+
 - PostgreSQL 14+ (optional, for integration tests)
 - Redis 7+ (optional)

@@ -2,7 +2,7 @@
 
 ## 环境要求
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 20+
 - Git
 - Docker Compose v2（可选；用于容器化环境）

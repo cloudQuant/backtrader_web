@@ -2,7 +2,7 @@
 
 **An AI + quant platform that takes traders from research questions to strategy drafts, backtests, and trading workflows.**
 
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB.svg?logo=python&logoColor=white)](https://python.org)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://python.org)
 [![Vue 3](https://img.shields.io/badge/Vue-3.4+-4FC08D.svg?logo=vuedotjs&logoColor=white)](https://vuejs.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -69,7 +69,7 @@ AI for Investor is an AI + quantitative trading MVP for developers, traders, and
 
 ### Prerequisites
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 20+
 - Git
 
