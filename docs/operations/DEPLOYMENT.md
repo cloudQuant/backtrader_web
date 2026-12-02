@@ -14,7 +14,7 @@ This guide covers deploying the AI for Investor platform to a production server.
 
 ### Software Requirements
 
-- Python 3.8+
+- Python 3.11+
 - PostgreSQL 13+ (production) or SQLite (development)
 - Nginx 1.18+ (for reverse proxy)
 - Certbot (for TLS certificates)

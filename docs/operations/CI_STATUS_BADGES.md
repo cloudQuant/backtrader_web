@@ -69,7 +69,7 @@ Frontend:
 
 ### Python Version
 ```markdown
-![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 ```
 
 ### Node Version

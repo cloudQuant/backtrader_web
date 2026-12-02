@@ -50,7 +50,7 @@ False
 ```
 
 该脚本会检查：
-- Python 版本是否为 3.10+
+- Python 版本是否为 3.11+
 - `backtrader` 是否可导入
 - `backtrader.Analyzer` 是否存在
 
@@ -126,7 +126,7 @@ python3 -m pip cache purge
 rm -rf venv
 
 # 创建新的虚拟环境
-python3.10 -m venv venv
+python3.11 -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 ```
 
@@ -190,7 +190,7 @@ ls -la
 始终使用虚拟环境开发，避免污染全局 Python 环境：
 
 ```bash
-python3.10 -m venv venv
+python3.11 -m venv venv
 source venv/bin/activate
 ```
 
@@ -243,7 +243,7 @@ A: 可能是本地 Python 版本或 pip 缓存问题：
 ### Q4: 卸载重装后问题依旧？
 
 A: 可能的原因：
-1. Python 版本不匹配（需要 3.10+）
+1. Python 版本不匹配（需要 3.11+）
 2. pip 版本过旧，尝试升级：`python3 -m pip install --upgrade pip`
 3. 系统级 Python 与虚拟环境冲突，确保激活了虚拟环境
 
